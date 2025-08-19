@@ -38,7 +38,7 @@ A cyberpunk-themed frontend developer portfolio featuring animated Matrix rain b
 ## Customization
 
 - Edit personal information in `index.html`
-- Modify colors and styles in `style2.css`
+- Modify colors and styles in `style.css`
 - Update skills and projects sections as needed
 - Replace placeholder images with your own
 
@@ -47,7 +47,7 @@ A cyberpunk-themed frontend developer portfolio featuring animated Matrix rain b
 ```
 matrix-portfolio/
 ├── index.html          # Main HTML file
-├── style2.css          # Styles and animations
+├── style.css          # Styles and animations
 ├── script.js           # JavaScript functionality
 └── README.md           # Documentation
 ```
